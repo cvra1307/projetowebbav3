@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tutoriais que podem te ajudar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Guia do dia a dia</p>
+  <h1>Tutoriais que podem te ajudar</h1>
+  <p class="lead">Passo a passo simples para tarefas do dia a dia. Escolha uma categoria, abra um tutorial e vá marcando as etapas.</p>
+  <label class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Pesquise por categorias" aria-label="Pesquise por categorias ou tutoriais" autocomplete="off">
+  </label>
+</header>
+
+<div class="layout">
+  <nav id="cats" aria-label="Categorias"></nav>
+  <main>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nenhum tutorial encontrado. Tente outra palavra ou escolha “Todos”.</p>
+  </main>
+</div>
+
+<footer>
+  <p><strong>Sua privacidade:</strong> este site não coleta dados, não pede cadastro, não usa cookies e não rastreia o que você faz.</p>
+  <p>Os vídeos explicativos serão criados com inteligência artificial, sem pessoas reais.</p>
+</footer>
+</div>
+
+<dialog id="dlg"></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
